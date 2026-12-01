@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.png" alt="Heater Project banner" width="100%" />
+</p>
+
 # Heater Project: Dryer Machine Controller
 
 Remote controller for a heater and an AC fan (a small drying machine). An **ESP32-S3** reads a **PT100** temperature probe, switches the heater through a solid-state relay, controls the fan speed with a phase-angle AC dimmer, and syncs with a **Firebase Realtime Database**. A **React Native (Expo)** Android app shows the live temperature and controls everything from your phone.
@@ -10,13 +14,10 @@ Remote controller for a heater and an AC fan (a small drying machine). An **ESP3
 
 > **WARNING: this project switches mains voltage (AC).** Read the [Safety](#safety) section before building anything. You are responsible for wiring and operating the hardware safely.
 
-<!--
-Add screenshots here, for example:
-![App screenshot](docs/images/app.png)
--->
-
-![App screenshot 1](Screen%20Shot%202026-11-29%20at%2002.46.14.png)
-![App screenshot 2](Screen%20Shot%202026-11-29%20at%2002.46.26.png)
+<p align="center">
+  <img src="Screen%20Shot%202026-11-29%20at%2002.46.14.png" width="45%" />
+  <img src="Screen%20Shot%202026-11-29%20at%2002.46.26.png" width="45%" />
+</p>
 
 ## Table of contents
 
