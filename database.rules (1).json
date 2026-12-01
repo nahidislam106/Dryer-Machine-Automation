@@ -1,0 +1,25 @@
+{
+  "rules": {
+    "device": {
+      "status": {
+        ".read": true,
+        ".write": false
+      },
+      "control": {
+        ".read": true,
+        ".write": true,
+        "targetTemp":    { ".validate": "newData.isNumber() && newData.val() >= 20 && newData.val() <= 80" },
+        "heaterEnabled": { ".validate": "newData.isBoolean()" },
+        "fanOn":         { ".validate": "newData.isBoolean()" },
+        "fanSpeed":      { ".validate": "newData.isNumber() && (newData.val() == 10 || newData.val() == 25 || newData.val() == 50 || newData.val() == 75 || newData.val() == 100)" },
+        "timer": {
+          "seconds": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 86400" },
+          "id":      { ".validate": "newData.isNumber()" },
+          "$other":  { ".validate": false }
+        },
+        "$other": { ".validate": false }
+      }
+    },
+    "$other": { ".read": false, ".write": false }
+  }
+}
