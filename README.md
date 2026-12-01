@@ -83,6 +83,8 @@ The app writes commands to `/device/control`; the ESP32 reads them (stream + pol
 
 ## Hardware
 
+![ESP32-S3 Heater and Fan Controller wiring diagram](ESP32-S3%20Heater%20and%20Fan%20Controller%20Diagram.png)
+
 ### Bill of materials
 
 | Part | Notes |
@@ -185,7 +187,7 @@ The app only works with **your own** Firebase project and device, so you still n
 
 ## Firmware setup
 
-The firmware is one file: [`firmware/src/main.cpp`](firmware/src/main.cpp). Edit the configuration block at its top:
+The firmware is one file: [`firmware/src/main.ino`](firmware/src/main.ino). Edit the configuration block at its top:
 
 ```cpp
 #define WIFI_SSID       "YOUR_WIFI_SSID"
@@ -320,7 +322,7 @@ Built-in software protections:
 
 ## Configuration reference
 
-All values are in the configuration block of `firmware/src/main.cpp`.
+All values are in the configuration block of `firmware/src/main.ino`.
 
 | Constant | Default | Meaning |
 |----------|---------|---------|
@@ -354,7 +356,7 @@ All values are in the configuration block of `firmware/src/main.cpp`.
 | Firebase SSL errors (`Failed to initialize the SSL layer`) | Check WiFi signal and power; keep the stream on its own `FirebaseData` object (already done in this firmware) |
 | App shows *Offline* | The ESP32 has not published for more than 15 s: check WiFi, the database secret, `FIREBASE_HOST` and the rules |
 | App shows "Failed to save" | The write was rejected: check the rules and that the values are in range |
-| `timerAlarmWrite not declared` / `timerBegin` errors | The firmware supports both ESP32 core 2.x and 3.x; make sure you use the latest `main.cpp` |
+| `timerAlarmWrite not declared` / `timerBegin` errors | The firmware supports both ESP32 core 2.x and 3.x; make sure you use the latest `main.ino` |
 
 ## Project structure
 
@@ -365,7 +367,7 @@ All values are in the configuration block of `firmware/src/main.cpp`.
 │   ├── components/         # RunTimerCard (hold target temperature for a set time)
 │   └── services/           # firebase.ts (database access)
 ├── firmware/
-│   ├── src/main.cpp        # complete ESP32-S3 firmware (single file)
+│   ├── src/main.ino        # complete ESP32-S3 firmware (single file)
 │   └── platformio.ini
 ├── docs/README.md          # wiring, libraries and test checklist
 ├── .github/workflows/      # APK release workflow
