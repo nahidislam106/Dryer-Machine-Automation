@@ -4,12 +4,12 @@
 // ==================== CONFIG (formerly config.h) ====================
 
 // ==================== WiFi Credentials ====================
-#define WIFI_SSID "Isabella"
-#define WIFI_PASSWORD "warandpeace1867"
+#define WIFI_SSID "******"
+#define WIFI_PASSWORD "******"
 
 // ==================== Firebase Credentials ====================
 #define FIREBASE_HOST "https://heater-909da-default-rtdb.firebaseio.com"
-#define FIREBASE_AUTH "srL3Em6I30Xl0WNVQD1bQWj56SGXcGNdzigUHO2a"
+#define FIREBASE_AUTH "******"
 // Or use API key + user auth:
 // #define FIREBASE_API_KEY "YOUR_API_KEY"
 // #define FIREBASE_USER_EMAIL "user@example.com"
